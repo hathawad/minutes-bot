@@ -4,7 +4,7 @@
 
 - [x] Pull minutes-bot on the M5.
 - [x] Make a clean copy of `2026-11-15/minutes/Diaconate Meeting Minutes - 11-15-2026 (draft).md`: drop the "Draft" banner at the top and the "Review notes for Doug" section at the bottom.
-- [ ] Confirm Jim Tunnessen's attendance (placed from seating only; never named in the transcript).
+- [x] Jim Tunnessen confirmed present (Doug, 2026-11-22).
 - [x] Find the minutes folder in personal Google Drive: "2026 Deacon Meeting Minutes" (https://drive.google.com/drive/folders/1qR5oTxuvSHrfaWimoEnW2DPXwGDdZoA8).
 - [x] Published 2026-11-22 via Chrome: https://docs.google.com/document/d/1kAuiuVw_s5CHEZqdzrjWr0eJiFDyCcfofprjfzOvEi0/edit (0.5" side / 0.25" top-bottom margins). The uploaded .docx source also sits in the folder. Original plan: publish as a Google Doc into that folder (`/gdrive` with `--folder <id>` if M5 has credentials, otherwise upload a .docx via Chrome). Add the folder ID to the `/gdrive` skill's folder list.
 - [ ] Send to Adam Gaschott (chair) for review.

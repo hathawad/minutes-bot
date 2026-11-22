@@ -9,7 +9,7 @@ Roster: 29 deacons. Quorum: 15.
 | 1 | Adam Gaschott | Chair |
 | 2 | Wally Allen | Opening prayer |
 | 3 | Tyrone Shire | |
-| 4 | Jim Tunnessen | likely; confirm from transcript |
+| 4 | Jim Tunnessen | confirmed present by Doug (2026-11-22) |
 | 5 | Armando Camejo | |
 | 6 | Scott Hamilton | |
 | 7 | Mike Tunez | |
