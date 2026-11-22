@@ -32,9 +32,9 @@ Jerry shared a devotion from **Deuteronomy 8:10-18**, on remembering that God ha
 
 **7:30pm - Approval of Agenda and Previous Meeting Minutes**
 
-* A motion was made to approve the agenda and the **04/30/2026** minutes. [Mover] made the motion. [Seconder] seconded. **M/S/P.**
+* A motion was made to approve the agenda and the **04/30/2026** minutes. The motion was seconded. **M/S/P.**
 * The 09/10/2026 minutes reached the Board late and were much longer than usual. **Jerry and Alfie will review and condense them** before approval. Open items from that meeting (fundraising versus tuition in the budget, and sales tax on merchandise) remain in follow-up.
-* Kris made a motion to delay approval of the 09/10/2026 minutes until the next meeting. [Seconder] seconded. **M/S/P.**
+* Kris made a motion to delay approval of the 09/10/2026 minutes until the next meeting. The motion was seconded. **M/S/P.**
 
 **7:36pm - FCIS Governance Standards Review - Standard 2.5**
 
@@ -66,7 +66,7 @@ Jerry read Standard 2.5:
 
 **8:17pm - Head of School Update - Terey Torralbas**
 
-* **FCIS visit, March 1:** FCIS will return for one full day with three visitors. They will review the change of program for the added grades, and they will meet with the Board on governance. **The majority of the Board should attend.** Terey, Alfie, and Jerry will prepare **Board governance training** early in the calendar year.
+* **FCIS visit, March 1, 2027:** FCIS will return for one full day with three visitors. They will review the change of program for the added grades, and they will meet with the Board on governance. **The majority of the Board should attend.** Terey, Alfie, and Jerry will prepare **Board governance training** early in the calendar year.
 * **Fifth grade and modulars:** This week the fifth graders are moving out of the modulars into the upper wing. The modulars are in poor condition and are being tested for mold. **There will not be room for these classes in August, and a plan is needed quickly.** The long-term need is about five more classrooms.
 * **Space options discussed:**
   * reconfiguring space with the church to free a classroom;
@@ -82,8 +82,8 @@ Jerry read Standard 2.5:
 
 * The governance committee's initial deliverables are complete.
 * **Board composition (Constitution Article IV, Section 1):** Alfie circulated a proposed limited amendment with three options and recommended **Option 1**. Option 1 keeps the requirement that **at least 60%** of Board members belong to Christchurch Miami. It opens the remaining seats to qualified members of other PCA churches or evangelical, Bible-believing churches, consistent with Article II. All three options would go to the Session, with Option 1 as the recommendation.
-* Alfie made a motion to adopt Option 1 and forward it to the Session. [Seconder and outcome.]
-* **Corporate bylaws:** Alfie has contacted legal counsel about updating the dissolution provision to include KCS. **The target is the January meeting.**
+* Alfie made a motion to adopt Option 1 and forward it to the Session as the Board's recommendation. The motion was seconded and **passed**.
+* **Corporate bylaws:** Alfie has contacted legal counsel about updating the dissolution provision to include KCS. **The target is the church's corporate meeting in January.**
 * **Joint stewardship committee:** The committee held its fourth meeting on October 8. Work is underway on an objective cost-sharing methodology and on campus space and utilization. Recommendations will go to the Session. The governance framework is drafted.
 
 **Open Floor**
@@ -111,7 +111,7 @@ KCS School Board Member Secretary
 **Drafting notes** (resolve, then delete this block before circulating)
 
 1. **Source.** These minutes were prepared from the Zoom recording because the Secretary was absent. Decide whether to say so in the minutes. The recording runs from about 7:28pm to 8:57pm only.
-2. **Attendance.** Jim and Diane are inferred from unnamed speakers. They are never named or addressed in the recording. Was anyone else present, such as Tom Gonzales? Confirm the location.
+2. **Attendance.** Jim and Diane are inferred from unnamed speakers. They are never named or addressed in the recording. Was anyone else present, such as Tom Gonzalez? Confirm the location.
 3. **Lisa's surname.** She is the Upper School Principal ("Ms. P"). The 12/11/2025 minutes name the incoming Upper School Principal as "Mrs. Pericles."
 4. **Agenda and 04/30 minutes motion.** The mover and seconder can't be identified.
 5. **09/10 minutes delay motion.** Kris moved; the seconder can't be identified.

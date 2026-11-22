@@ -19,7 +19,7 @@ Source: Zoom transcript `transcripts/GMT20261015-232749_Recording_transcript.txt
 | Speaker 7 | Lisa, Upper School Principal | High. Calls herself "the upper school principal" and is called "Ms. P." |
 | Speaker 2 | Probably Jim | Low. Asks practical questions about funds, the sewer, and where candidates from other churches would come from. Never named. |
 | Speaker 6 | Probably Diane | Low. Asks Lisa how much she teaches and says "if I were a fifth grade mother." Never named. |
-| Speaker 8 | Unknown | Reads out the 3.44% rate. Kris may be referring to this person when she calls him "more of the visionary" on the strategic plan, and he replies "That's not my job, so I'd be happy to." Could be Tom Gonzales. |
+| Speaker 8 | Unknown | Reads out the 3.44% rate. Kris may be referring to this person when she calls him "more of the visionary" on the strategic plan, and he replies "That's not my job, so I'd be happy to." Could be Tom Gonzalez. |
 | Speakers 4, 9, 10 | Unknown | Interjections only. |
 
 Jim and Diane are never named or addressed, so their attendance is inferred. Terey refers to Jim in the third person ("I assumed it was from Jim"), which doesn't settle it either way.
@@ -28,7 +28,7 @@ Jim and Diane are never named or addressed, so their attendance is inferred. Ter
 
 1. **Agenda and 04/30/2026 minutes.** At 00:43 to 03:12 the transcript reads "I second. I am moves. Okay. Second." Then Speaker 2 says "I'll" and the Teresa device says "be seconds." Jerry: "Anyone opposed? Hearing none. That motion carries." The mover and seconder can't be identified. Passed.
 2. **Delay approval of the 09/10/2026 minutes.** At 07:58, Speaker 5 (Kris): "I move that we delay approval of the September minutes till our next meeting. I'll be second." The second is merged into the same speaker block, so the seconder is unknown. Jerry: "Hearing none." Then "Passes."
-3. **Adopt Option 1 on Board composition and forward it to the Session.** At 1:25:31 Alfie says: "I'd like to make a motion that we adopt option one... I'll make a motion there." Discussion followed, and the recording ends without a second or a vote. **Outcome unknown.**
+3. **Adopt Option 1 on Board composition and forward it to the Session.** At 1:25:31 Alfie says: "I'd like to make a motion that we adopt option one... I'll make a motion there." Discussion followed, and the recording ends without a second or a vote. **[RESOLVED 11/12: passed; see addendum below.]** **Outcome unknown.**
 
 ## Names and spellings to confirm
 

@@ -77,7 +77,7 @@ Alfie read Standard 2.6:
 
 * Kris asked, for the second month, that September financials be kept out of the Board folders until file issues are resolved. Revised projections arrived on the day of the meeting with formula errors and no summary of changes, and she will no longer take changes on the day of a meeting.
 * Terey explained that staff had understood the meeting to be in December and were corrected that morning. Staff now know the finance committee meets two weeks before each Board meeting.
-* Alfie asked that agendas and materials go out earlier so members have time to review them before meetings.
+* Alfie said agendas will go out sooner and asked that materials arrive with enough time for members to review them before meetings.
 
 *Revised Budget 2026-2027*
 
@@ -88,7 +88,7 @@ Alfie read Standard 2.6:
 *Draft Budget 2027-2028*
 
 * Kris asked the Board to approve the preliminary 2027-2028 planning budget (column E), which sets planning assumptions for tuition and does not authorize expenditures.
-* Jim asked whether it includes reserves. The prior budget carried **$250,000** in reserves (**$100,000** for unknown expenses and **$150,000** for capital), which covered this year's shortfall. Kris confirmed the preliminary budget has no reserves line; it is for tuition planning only, and reserves will be addressed in the March revision once enrollment and compensation are clearer. Jim said the Board needs to stop planning on revising budgets every year.
+* Jim asked whether it includes reserves. The prior budget carried **$250,000** in reserves (**$100,000** for unknown expenses and **$150,000** for capital), which covered this year's shortfall. Kris confirmed the preliminary budget has no reserves line; it is for tuition planning only, and reserves will be addressed in the March revision once enrollment and compensation are clearer. Jim said the Board needs to stop planning break-even budgets every year.
 * **The preliminary 2027-2028 budget was tabled.** The reserves question goes to the next finance committee meeting.
 
 *Annual Budget Planning and Approval Calendar*
@@ -109,7 +109,7 @@ Alfie read Standard 2.6:
 * **Tuition discount:** Jerry asked the Board to continue the family's employee tuition discount. Terey had already approved it for the remainder of this year, and it is already in the budget.
 * The Board discussed precedent. Members noted that any continuation should be supported by a standard policy, and agreed that this situation is unique given Colleen's roles as employee, parent, and church member. Future cases would be evaluated individually. A follow-up policy is needed.
 * Doug made a motion to continue the family's current employee tuition discount for the children through their time at KCS, ending if they leave the school. Kris seconded. **Passed unanimously.**
-* Jerry proposed a scholarship in Colleen's name, open to community donations, that could cover the family's remaining tuition while the children are at KCS and then continue to help other families. The Board agreed it should be explored first, including donation and legal implications and availability of funds.
+* Jerry proposed associating Colleen's name with a future scholarship or fund for families. Doug suggested a fund open to community donations that could cover the family's remaining tuition while the children are at KCS and then continue for other families. Kris moved to establish it; at Jerry's suggestion, the Board agreed it should be explored first, including donation and legal implications and availability of funds.
 * Kris made a motion to have Jacky Donate explore a scholarship fund in Colleen Zanardi's name and all that is involved. Diane seconded. **M/S/P.**
 
 **Facilities - Alfie Hernandez**
@@ -118,12 +118,12 @@ Alfie read Standard 2.6:
 
 * Engineering plans and permits for connecting to the county sewer are approved. Bids are coming in at upwards of **$500,000**, which is still below the earlier pump-station estimate of more than **$600,000**.
 * Before committing, Alfie will ask the county whether the existing septic system (rated for about **400** students) can be kept or enlarged, or whether proximity to the sewer line requires a hookup. A full hookup may still be needed for campus growth, including restrooms for the church, so the decision should be made comprehensively.
-* The permit is approved; a contractor only needs to pull it to start the clock, and the contractor can be changed later. No Board action was needed.
+* The permit is approved; a contractor only needs to pull it to keep it from lapsing, and the contractor can be changed later. No Board action was needed.
 * Asked whether the church would share the sewer cost, Alfie said he has raised the funding model with Pastor James Drake and it will be discussed.
 
 *Two Existing Modulars (Two Classrooms by August 2027)*
 
-* The joint committee on space is still working on whether church administrative offices will move, which could free about two classrooms. Alfie had priced two new state- and county-approved, hurricane-rated modulars.
+* The joint committee on space is still working through options. Alfie had priced two new state- and county-approved, hurricane-rated modulars.
 * **The two existing modulars can no longer be used as classrooms.** Students have been consolidated into the main buildings, and the old units may remain as storage. This sets the plan back two classrooms.
 * The likely need is two 24x50 or 24x60 modulars (capacity about **80** students), which are permitted by code, with a lead time of two to three months. Location is still open; easements rule out the area behind the current units.
 * Terey and Alice Hernandez are mapping church and school space use for the joint committee, which meets next week, and will report to the Board. Classrooms are needed by **August 2027** for fifth- and seventh-grade growth, so decisions must come soon.
@@ -161,8 +161,8 @@ Alfie read Standard 2.6:
 * **Seventh-grade re-enrollment:** Asked how many current sixth graders have registered for seventh grade, Lisa estimated about six of eleven, to be confirmed with admissions. The families not yet registered have historically registered late; Lisa has called and met with each, and they intend to stay. Only **two** are applying elsewhere, for programs KCS does not offer. Fifth grade has about **35** students.
 * Lisa said the middle school program is academically competitive with the larger schools families have traditionally moved to, and that growth will take time and word of mouth; she asked the Board to help spread the word. High school remains open as a future possibility. Terey agreed the program needs time to establish.
 * **Sports:** Terey said sports, especially basketball, are a major factor in keeping upper-school students. **Alfie will price a covered, lighted outdoor basketball court and bring a proposal.** Terey asked for the numbers before the **UKnight Fund campaign in February** so Jacky can set goals.
-* Alfie noted funds for the modulars are available but will not be spent until a decision is made. Second floors on existing buildings are a longer-term option.
-* **Trustee's Handbook:** Terey has given Board members copies of the NAIS Trustee's Handbook. Alfie is reading it and recommended it; copies will be ordered for anyone who needs one.
+* Jim asked whether there is time to let the program develop given the large expenses ahead. Alfie noted funds for the modulars are available but will not be spent until a decision is made. Jerry raised second floors on existing buildings, which Alfie called a longer-term option.
+* **Trustee's Handbook:** Terey has given Board members copies of the Trustee's Handbook. Alfie is reading it and recommended it; copies will be ordered for anyone who needs one.
 
 **Closing Prayer & Adjournment**
 

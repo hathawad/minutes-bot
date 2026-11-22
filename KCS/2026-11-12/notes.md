@@ -245,8 +245,8 @@ record as presented / adopted per transcript.*
   distinct from Development fundraising, though donations could later be invited.
 - *(Chunk 05)* Proposal refined: a scholarship fund in Colleen's name, open to community donations,
   could cover the remaining tuition for her children while at KCS and continue for other families
-  afterward. Jerry began a motion to set one up; Kris suggested the Board first have it explored
-  (donation and legal implications, availability of funds) rather than approve creating it outright.
+  afterward. Doug suggested the donor-funded version; Kris moved to set one up; Jerry suggested the Board first
+  have it explored (donation and legal implications, availability of funds). *(Corrected per Fable review.)*
 - **Kris made a motion to have Jacky Donate explore a scholarship fund in Colleen Zanardi's name and
   all that is involved. Diane seconded. M/S/P.**
 - *(Omit: Jerry's personal reflection about his own family; remaining-percentage figures.)*

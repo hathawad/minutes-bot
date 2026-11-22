@@ -46,7 +46,7 @@ Alfie shared a devotion from **Psalm 119:97-104**: true wisdom comes from God an
 **Finance Office Update - Kris Roth (on behalf of Ana Prinz)**
 
 * Kris presented the Flourish investment update. The Board's question on Flourish rates versus CDs was answered; holdings are monitored and will be adjusted as CDs mature.
-* Kris asked that financial materials be finalized and shared ahead of the meeting rather than revised on the day. Alfie asked that agendas and materials go out earlier.
+* Kris asked that financial materials be finalized and shared ahead of the meeting rather than revised on the day. Alfie said agendas will go out sooner and asked that materials arrive with time to review.
 * Diane made a motion to approve the **revised 2026-2027 budget**. Jim seconded. **M/S/P.**
 * The **preliminary 2027-2028 planning budget was tabled.** The question of reserves goes to the next finance committee meeting.
 * Jim made a motion to adopt the **annual budget planning and approval calendar** proposed by Kris. Diane seconded. **M/S/P.** The calendar:
@@ -65,7 +65,7 @@ Alfie shared a devotion from **Psalm 119:97-104**: true wisdom comes from God an
 **Facilities - Alfie Hernandez**
 
 * **Sewer project:** Permits are approved and bids came in higher than expected. Alfie will ask the county whether the existing septic system can be kept or expanded before the Board commits. Cost sharing with the church will be discussed.
-* **Modulars:** The two existing modulars can no longer be used as classrooms, and students have been moved into the main buildings. Two new modulars are the likely plan for **August 2027**. The joint committee on space meets next week and will report to the Board.
+* **Modulars:** The two existing modulars can no longer be used as classrooms, and students have been moved into the main buildings. Two new modulars are the fallback option for **August 2027** and would replace the lost classrooms. The joint committee on space meets next week and will report to the Board.
 
 **Work Streams Update**
 
@@ -77,7 +77,8 @@ Alfie shared a devotion from **Psalm 119:97-104**: true wisdom comes from God an
 **Governance**
 
 * The Board will meet **every four weeks**, in keeping with the Constitution's requirement to meet at least monthly.
-* Alfie will consult an attorney about the school's incorporation and the dissolution provision (Article IX) of the church's corporate bylaws, ahead of the church's corporate meeting in January.
+* Alfie will consult an attorney about the school's incorporation, ahead of the church's corporate meeting in January.
+* Alfie also wants to address the dissolution provision (Article IX) of the church's corporate bylaws, which does not mention the school.
 
 **Head of School Update - Terey Torralbas**
 
@@ -93,7 +94,7 @@ Alfie shared a devotion from **Psalm 119:97-104**: true wisdom comes from God an
 * **Wayside:** Cornerstone Church is taking over Wayside and has worked well with KCS. They intend to strengthen the arrangement for the long term.
 * **Upper school enrollment:** Lisa reported on seventh-grade re-enrollment. Most families intend to stay, and she asked the Board to help spread the word about the middle school program.
 * **Sports:** Alfie will price a covered, lighted outdoor basketball court and bring a proposal ahead of the February UKnight Fund campaign.
-* Copies of the NAIS Trustee's Handbook will be ordered for any member who needs one.
+* Copies of the Trustee's Handbook will be ordered for any member who needs one.
 
 **Closing Prayer & Adjournment**
 

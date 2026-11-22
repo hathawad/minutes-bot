@@ -10,7 +10,7 @@
 * Terey Torralbas, Head of School
 * Kris Roth, Board Member
 * Alfie Hernandez, Board Member
-* Jim Sue, Board Member [likely present; not confirmed by name in transcript]
+* Jim Sue, Board Member
 * Diane Lee, Board Member [likely present; not confirmed by name in transcript]
 
 **Absent:**
@@ -19,9 +19,9 @@
 
 **Guests:**
 
-* Lisa [surname to confirm; possibly "Pericles," per the 12/11/2025 minutes], Upper School Principal
+* Lisa Pericles, Upper School Principal
 * Student council representatives and their parents (opening presentation)
-* [Possibly Tom Gonzales; an unidentified speaker took part in the finance discussion. Confirm.]
+* [Possibly Tom Gonzalez; an unidentified speaker took part in the finance discussion. Confirm.]
 
 ---
 
@@ -77,7 +77,7 @@ Jerry read Standard 2.5:
 * To accommodate this when redistributing the budget, the business office removed the **$250,000** of planned transfers to reserves (building fund and capital fund). The operating budget still shows a **$100,000** loss for the year.
 * **The finance committee will re-budget and bring a revised budget back to the Board for approval**, because the school cannot have an operating budget with a $100,000 loss in it. Kris did not want projections simply substituted for budget figures; the projections need to be reviewed to see what is changing and whether they are realistic.
 * **Current projections:** a small operating surplus of about **$3,000**. At the end of August, the operating budget was **$36,000** in the black. The overall projection was about **$115,000**, because fundraising is expected to exceed what is spent this year.
-* **UKnight funds cannot offset the operating budget.** If the school raises $140,000 and spends $20,000 this year, the $120,000 timing difference cannot be used to cover an operating loss. Kris summarized it as: the operating budget is where we live, and the fundraising budget is where we drink.
+* **UKnight funds cannot offset the operating budget.** If the school raises $140,000 and spends $20,000 this year, the $120,000 timing difference cannot be used to cover an operating loss. Kris summarized it as: the operating budget is where we live, and the fundraising budget is where we dream.
 * Kris had asked that budget figures be left out of this month's report because they are not correct. Her message to the Board: it is a work in progress, the problem is known, and it is being addressed.
 
 **Designated Gifts**
@@ -100,7 +100,7 @@ Jerry read Standard 2.5:
 
 * Jerry noted that the school's budget is to be presented to the Session [next Tuesday, per transcript]. Since revised figures will not be ready, he asked that a short statement be drafted explaining why the numbers are not available. Terey will include it in her report to the Session.
 
-**8:03pm - Upper School Update - Lisa [surname to confirm], Upper School Principal**
+**8:03pm - Upper School Update - Lisa Pericles, Upper School Principal**
 
 * **Enrollment.** The sixth grade has **10 students**: eight returning and two new from the community. Last year's fifth grade had about 35 students across three sections. Many families had already committed elsewhere before the middle school was announced in November.
 * **Retention.** Lisa reported that families habitually treat fifth grade as the end of elementary and begin looking elsewhere. She held a coffee chat with fifth-grade parents to make the case for staying. Her hope is for two sections each of sixth and seventh grade; realistically, one of each is expected. Current students and parents report that they love the program.
@@ -115,7 +115,7 @@ Jerry read Standard 2.5:
 
 **FCIS Visit - March 1**
 
-* **FCIS will visit on March 1** [2027]. A save-the-date was emailed. The visit covers the **change of program** (adding sixth and then seventh grade; FCIS will visit for the next three years) and **governance with the Board**. Three visitors are coming, for one full day. The program portion is expected to take about two hours; the Board portion will be longer, as FCIS will check progress on its governance recommendations.
+* **FCIS will visit on March 1, 2027.** A save-the-date was emailed. The visit covers the **change of program** (adding sixth and then seventh grade; FCIS will visit for the next three years) and **governance with the Board**. Three visitors are coming, for one full day. The program portion is expected to take about two hours; the Board portion will be longer, as FCIS will check progress on its governance recommendations.
 * **The majority of the Board should plan to attend.**
 * **Board governance training** will be held early in the calendar year so members are fluent in governance language when FCIS asks questions. **Terey will put this together with Alfie and Jerry**, likely with some homework and training sessions outside regular Board meetings.
 * Terey's aim is to complete what FCIS has asked well ahead of the three-year window. She will follow up with Allison [FCIS contact; confirm] on details.
@@ -148,13 +148,13 @@ Jerry read Standard 2.5:
 * At the 09/10 meeting the Board adopted the Governance Review and Committee Charter Recommendations as a draft and living document; it is the Board's roadmap.
 * The initial deliverables (reviewing the governing documents and establishing committee charters) are complete.
 * **KCS Constitution, Article IV, Section 1 (Board composition).** Alfie completed the review and circulated a proposed limited constitutional amendment with three options:
-  * **Option 1 (recommended):** keeps the requirement that **at least 60%** of Board members be members of Christchurch Miami [transcript: "Christchurch land"; confirm church name in the amendment text], and opens the remaining positions to qualified members of other PCA churches or evangelical, Bible-believing churches, consistent with Article II. PCA churches remain the stated preference.
+  * **Option 1 (recommended):** keeps the requirement that **at least 60%** of Board members be members of Christchurch Miami, and opens the remaining positions to qualified members of other PCA churches or evangelical, Bible-believing churches, consistent with Article II. PCA churches remain the stated preference.
   * **Option 2:** a simple majority from the church, with no reference to the PCA.
   * **Option 3:** a PCA majority. Terey noted this is close to the current constraint that limits the Board's growth.
 * Alfie wants all three options to go to the Session so it can see what was considered, with Option 1 as the recommendation. His goal was to agree on final language and forward the recommendation to the Session.
-* **Alfie made a motion to adopt Option 1** [and forward it to the Session]. Discussion followed: Kris and Jim clarified the differences between the options. Terey said candidates from other churches are readily available (former parents, retired educators), and that the Board has discussed not having a majority of current parents. Jerry gave the example of a former principal the Board would like to recruit who does not attend a PCA church.
-* **[The recording ends during this discussion, at approximately 8:57pm. No second or vote is captured. Outcome to confirm.]**
-* **Corporate bylaws (dissolution provision).** Alfie has contacted legal counsel and is awaiting a response. The corporate board has agreed to update the dissolution provision to include KCS. Incorporating KCS under the umbrella of Kendall Continuing Presbyterian Church is a possibility. **Target: the January meeting.**
+* **Alfie made a motion to adopt Option 1** and forward it to the Session as the Board's recommendation. Discussion followed: Kris and Jim clarified the differences between the options. Terey said candidates from other churches are readily available (former parents, retired educators), and that the Board has discussed not having a majority of current parents. Jerry gave the example of a former principal the Board would like to recruit who does not attend a PCA church.
+* The motion was seconded and **passed**. (The recording ends during this discussion; the outcome was reported by Alfie at the 11/12/2026 meeting, and the Session amended and approved the recommendation on October 27, 2026.)
+* **Corporate bylaws (dissolution provision).** Alfie has contacted legal counsel and is awaiting a response. The corporate board has agreed to update the dissolution provision to include KCS. Incorporating KCS under the umbrella of Kendall Presbyterian Church is a possibility. **Target: the January meeting.**
 
 **Joint Stewardship Committee**
 
