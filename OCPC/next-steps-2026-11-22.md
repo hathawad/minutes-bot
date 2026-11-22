@@ -7,7 +7,7 @@
 - [x] Jim Tunnessen confirmed present (Doug, 2026-11-22).
 - [x] Find the minutes folder in personal Google Drive: "2026 Deacon Meeting Minutes" (https://drive.google.com/drive/folders/1qR5oTxuvSHrfaWimoEnW2DPXwGDdZoA8).
 - [x] Published 2026-11-22 via Chrome: https://docs.google.com/document/d/1kAuiuVw_s5CHEZqdzrjWr0eJiFDyCcfofprjfzOvEi0/edit (0.5" side / 0.25" top-bottom margins). The uploaded .docx source also sits in the folder. Original plan: publish as a Google Doc into that folder (`/gdrive` with `--folder <id>` if M5 has credentials, otherwise upload a .docx via Chrome). Add the folder ID to the `/gdrive` skill's folder list.
-- [ ] Send to Adam Gaschott (chair) for review.
+- [x] Sent to Adam Gaschott and Mike Tuñez for review (2026-11-22, from doughathaway@gmail.com).
 
 ## 2. Next meeting: approvals carried over
 
