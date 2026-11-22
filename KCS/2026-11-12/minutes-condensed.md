@@ -71,7 +71,7 @@ Alfie shared a devotion from **Psalm 119:97-104**: true wisdom comes from God an
 
 * **Governance and Board Development:** The Constitution review and the charters for all three work streams are complete. The governance manual, orientation and recruitment frameworks, Board calendar, and self-evaluation process are in progress.
 * **Strategic Planning and Financial Alignment:** The budget calendar adopted at this meeting completes a deliverable.
-* **Advancement and Development:** Tom, Jacky, and Terey will hold a first meeting. School merchandise is selling well, with profits going to the UKnight Fund. **The Board is awaiting Tom's guidance on sales tax for merchandise.**
+* **Advancement and Development:** Tom, Jacky, and Terey will hold a first meeting. School merchandise is selling well, with profits going to the UKnight Fund. **The Board is awaiting guidance on sales tax for merchandise.**
 * Alfie asked each member to keep a copy of the work stream charters and deliverables as part of the Board manual.
 
 **Governance**

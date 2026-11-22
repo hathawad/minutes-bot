@@ -1,6 +1,6 @@
 **KCS Board Meeting Minutes**
 **Thursday, 10/15/2026 6:00pm**
-**Location: Media Center [confirm]**
+**Location: Cafeteria**
 
 **Attending:**
 
@@ -67,7 +67,7 @@ Jerry read Standard 2.5:
 **8:17pm - Head of School Update - Terey Torralbas**
 
 * **FCIS visit, March 1, 2027:** FCIS will return for one full day with three visitors. They will review the change of program for the added grades, and they will meet with the Board on governance. **The majority of the Board should attend.** Terey, Alfie, and Jerry will prepare **Board governance training** early in the calendar year.
-* **Fifth grade and modulars:** This week the fifth graders are moving out of the modulars into the upper wing. The modulars are in poor condition and are being tested for mold. **There will not be room for these classes in August, and a plan is needed quickly.** The long-term need is about five more classrooms.
+* **Fifth grade and modulars:** This week the fifth graders are moving out of the modulars into the upper wing. The modulars are in poor condition and are being evaluated. **There will not be room for these classes in August, and a plan is needed quickly.** The long-term need is about five more classrooms.
 * **Space options discussed:**
   * reconfiguring space with the church to free a classroom;
   * replacing the modulars, where the rule on replacing portables needs research;
@@ -86,13 +86,9 @@ Jerry read Standard 2.5:
 * **Corporate bylaws:** Alfie has contacted legal counsel about updating the dissolution provision to include KCS. **The target is the church's corporate meeting in January.**
 * **Joint stewardship committee:** The committee held its fourth meeting on October 8. Work is underway on an objective cost-sharing methodology and on campus space and utilization. Recommendations will go to the Session. The governance framework is drafted.
 
-**Open Floor**
+**Adjournment**
 
-* [Not recorded.]
-
-**Closing Prayer & Adjournment**
-
-* [Not recorded.]
+* The meeting was adjourned.
 
 ---
 
@@ -106,15 +102,3 @@ Respectfully submitted,
 Doug Hathaway
 KCS School Board Member Secretary
 
----
-
-**Drafting notes** (resolve, then delete this block before circulating)
-
-1. **Source.** These minutes were prepared from the Zoom recording because the Secretary was absent. Decide whether to say so in the minutes. The recording runs from about 7:28pm to 8:57pm only.
-2. **Attendance.** Jim and Diane are inferred from unnamed speakers. They are never named or addressed in the recording. Was anyone else present, such as Tom Gonzalez? Confirm the location.
-3. **Lisa's surname.** She is the Upper School Principal ("Ms. P"). The 12/11/2025 minutes name the incoming Upper School Principal as "Mrs. Pericles."
-4. **Agenda and 04/30 minutes motion.** The mover and seconder can't be identified.
-5. **09/10 minutes delay motion.** Kris moved; the seconder can't be identified.
-6. **Option 1 motion.** The recording ends during the discussion. Was it seconded and voted on? Fill in the outcome or rewrite it as "discussion continued."
-7. **Open Floor, closing prayer, motion to adjourn, adjournment time.** These were not recorded.
-8. **Next meeting date.** It is not stated in the recording. November 12 is taken from the repo.
