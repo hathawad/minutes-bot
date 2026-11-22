@@ -56,3 +56,9 @@ Previous minutes: October 18, 2026 (`../2026-10-18/minutes/`)
 - Mercy Ministry: Mike Tunez flagged rising outside requests and the need to limit them. Possible policy discussion. Watch the liability rule in `../guide.md`.
 - Hurricane season ends Nov 30.
 - Drafting rules: `../guide.md` (no em dashes, ~7/10 detail, omit firearms/9:21 specifics, one alphabetical attendance list).
+
+## Next step (handoff to M5)
+
+- Publish to Doug's personal Google Drive, "OCPC deacon meeting minutes" folder. Chrome extension was flaky on the Air and `/gdrive` has no credentials there.
+- Before publishing, make a clean copy: drop the "Draft" banner and the "Review notes for Doug" section.
+- Still soft: Jim Tunnessen's attendance (from seating only).
