@@ -14,7 +14,7 @@
 
 **Also present:**
 
-* Tom Gonzales
+* Tom Gonzalez
 
 **6:00pm - Call to Order, Opening Prayer, Dinner Served**
 

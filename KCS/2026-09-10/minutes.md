@@ -14,7 +14,7 @@
 
 **Also present:**
 
-* Tom Gonzales (not yet a Board member)
+* Tom Gonzalez (not yet a Board member)
 
 ---
 

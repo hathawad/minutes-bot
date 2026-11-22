@@ -139,7 +139,7 @@ Alfie read Standard 2.6:
 
 **Meeting Frequency**
 
-* The Board will now meet **every four weeks** rather than every six, to follow the Constitution. Alfie read the requirement that the Board meet "at least once each month, at a minimum."
+* The Board will now meet **every four weeks** rather than every six, to follow the Constitution. Alfie read the requirement that the Board meet "at least once each month."
 
 **Incorporation and Dissolution - Alfie Hernandez**
 

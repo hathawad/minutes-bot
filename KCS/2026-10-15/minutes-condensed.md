@@ -17,7 +17,7 @@
 
 **Guests:**
 
-* Lisa Pericles, Upper School Principal
+* Mrs. Lisa Pericles, Upper School Principal
 * Student council representatives and their parents
 
 **Call to Order, Opening Prayer, Dinner Served**
@@ -101,4 +101,3 @@ Jerry read Standard 2.5:
 Respectfully submitted,
 Doug Hathaway
 KCS School Board Member Secretary
-

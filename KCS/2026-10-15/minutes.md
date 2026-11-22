@@ -19,7 +19,7 @@
 
 **Guests:**
 
-* Lisa Pericles, Upper School Principal
+* Mrs. Lisa Pericles, Upper School Principal
 * Student council representatives and their parents (opening presentation)
 
 ---
@@ -75,7 +75,7 @@ Jerry read Standard 2.5:
 * In doing so, they found that the budget had been built on **488 students**, while actual enrollment came in at **471**, a revenue shortfall of about **$300,000**.
 * To accommodate this when redistributing the budget, the business office removed the **$250,000** of planned transfers to reserves (building fund and capital fund). The operating budget still shows a **$100,000** loss for the year.
 * **The finance committee will re-budget and bring a revised budget back to the Board for approval**, because the school cannot have an operating budget with a $100,000 loss in it. Kris did not want projections simply substituted for budget figures; the projections need to be reviewed to see what is changing and whether they are realistic.
-* **Current projections:** a small operating surplus of about **$3,000**. At the end of August, the operating budget was **$36,000** in the black. The overall projection was about **$115,000**, because fundraising is expected to exceed what is spent this year.
+* **Current projections:** a small operating surplus of about **$3,000**. At the end of August, the operating budget was **$36,000** in the black. The overall projected surplus was about **$115,000**, because fundraising is expected to exceed what is spent this year.
 * **UKnight funds cannot offset the operating budget.** If the school raises $140,000 and spends $20,000 this year, the $120,000 timing difference cannot be used to cover an operating loss. Kris summarized it as: the operating budget is where we live, and the fundraising budget is where we dream.
 * Kris had asked that budget figures be left out of this month's report because they are not correct. Her message to the Board: it is a work in progress, the problem is known, and it is being addressed.
 
@@ -117,7 +117,7 @@ Jerry read Standard 2.5:
 * **FCIS will visit on March 1, 2027.** A save-the-date was emailed. The visit covers the **change of program** (adding sixth and then seventh grade; FCIS will visit for the next three years) and **governance with the Board**. Three visitors are coming, for one full day. The program portion is expected to take about two hours; the Board portion will be longer, as FCIS will check progress on its governance recommendations.
 * **The majority of the Board should plan to attend.**
 * **Board governance training** will be held early in the calendar year so members are fluent in governance language when FCIS asks questions. **Terey will put this together with Alfie and Jerry**, likely with some homework and training sessions outside regular Board meetings.
-* Terey's aim is to complete what FCIS has asked well ahead of the three-year window. She will follow up with the FCIS contact on details.
+* Terey's aim is to complete what FCIS has asked as early as possible. She will follow up with the FCIS contact on details.
 
 **Fifth Grade Move and Modulars**
 
@@ -130,7 +130,7 @@ Jerry read Standard 2.5:
 
 **Space Options**
 
-* Terey: a move under discussion with the church (the church moving out of the main office and the school moving out of the church space) would free one classroom and buy a year.
+* Terey: a space reconfiguration under discussion with the church would free one classroom and buy a year.
 * Alfie: the joint stewardship committee is having these conversations. The two portables have likely been lost. The approach is to reconfigure and make better use of existing space first, then see how many classrooms are still short (likely two or three), and decide what to build rather than planning to build. **Modular buildings** of about 2,000 square feet with bathrooms, for about 80 students, could cost roughly **$400,000 to $500,000** against the **$5 million** building, and go up in about three months, with permits through the existing engineer.
 * Jim asked whether this depends on the sewer. Alfie said there is another sewer issue that needs a conversation, and he is waiting on numbers; the units could likely tap into existing service. Additional **bathrooms** are needed, and longer-range plans need to be discussed with the church.
 
@@ -151,7 +151,7 @@ Jerry read Standard 2.5:
   * **Option 2:** a simple majority from the church, with no reference to the PCA.
   * **Option 3:** a PCA majority. Terey noted this is close to the current constraint that limits the Board's growth.
 * Alfie wants all three options to go to the Session so it can see what was considered, with Option 1 as the recommendation. His goal was to agree on final language and forward the recommendation to the Session.
-* **Alfie made a motion to adopt Option 1** and forward it to the Session as the Board's recommendation. Discussion followed: Kris and Jim clarified the differences between the options. Terey said candidates from other churches are readily available (former parents, retired educators), and that the Board has discussed not having a majority of current parents. Jerry gave the example of a former principal the Board would like to recruit who does not attend a PCA church.
+* **Alfie made a motion to adopt Option 1** and forward it to the Session as the Board's recommendation. Discussion followed: Kris and Jerry clarified the differences between the options. Terey said candidates from other churches are readily available (former parents, retired educators), and that the Board has discussed not having a majority of current parents. Jerry gave the example of a former principal the Board would like to recruit who does not attend a PCA church.
 * The motion was seconded and **passed**. (The recording ends during this discussion; the outcome was reported by Alfie at the 11/12/2026 meeting, and the Session amended and approved the recommendation on October 27, 2026.)
 * **Corporate bylaws (dissolution provision).** Alfie has contacted legal counsel and is awaiting a response. The corporate board has agreed to update the dissolution provision to include KCS. Incorporating KCS under the umbrella of Kendall Presbyterian Church is a possibility. **Target: the church's corporate meeting in January.**
 
@@ -159,7 +159,7 @@ Jerry read Standard 2.5:
 
 * The committee held its **fourth meeting on October 8**. Its objective is a transparent, equitable, and sustainable shared stewardship framework for the shared campus and resources, organized around finance, campus utilization, and governance.
 * **Finance:** an initial analysis of shared expenses has been prepared toward an objective cost-sharing methodology. Alfie noted the work is complex, including understanding how current figures (such as the **$13,000 per month**) were set.
-* **Campus space and utilization:** information and deliverables are being organized to evaluate space usage, capacity, and future needs; the recommendation will go to the Session. Alfie has spoken with Pastor Drake and the church, who were receptive, and met with an architect.
+* **Campus space and utilization:** information and deliverables are being organized to evaluate space usage, capacity, and future needs; the recommendation will go to the Session. Alfie has spoken with Pastor James Drake and the church, who were receptive, and met with an architect.
 * **Governance:** the governance framework is drafted and complete.
 * No other committee updates were given.
 

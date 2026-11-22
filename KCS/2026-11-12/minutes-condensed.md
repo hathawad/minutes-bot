@@ -99,7 +99,7 @@ Alfie shared a devotion from **Psalm 119:97-104**: true wisdom comes from God an
 **Closing Prayer & Adjournment**
 
 * Diane made a motion to adjourn. Kris seconded. **M/S/P.**
-* Jerry led the closing prayer. The meeting adjourned at 7:55pm.
+* Jerry led the closing prayer. The meeting adjourned at **7:55pm**.
 
 ---
 
@@ -112,4 +112,3 @@ Alfie shared a devotion from **Psalm 119:97-104**: true wisdom comes from God an
 Respectfully submitted,
 Doug Hathaway
 KCS School Board Member Secretary
-
