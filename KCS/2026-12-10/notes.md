@@ -91,6 +91,33 @@ Speaker 1 = Alfie throughout. Speaker 2 appears to be Doug calling motions and s
   come back to the Board, then the Session.
 - **Next:** Lisa Pericles (Upper School classrooms) is starting, then Kris (finance).
 
+## Chunk 3 (Plaud 18:48:21, 7m 49s)
+
+`transcripts/incremental/03 - 2026-12-10 18_48_21-transcript.txt`
+
+Speaker 1 = Lisa, Speaker 3 = Alfie. Lisa's opening thanks are at the end of chunk 2.
+
+- **Upper School classrooms (Lisa):**
+  - Ten-year goal: keep three 5th grade classes and grow to two classes each in 6th, 7th and 8th,
+    so nine Upper School rooms (5th-8th), ideally together.
+  - Wants the Board to plan for the end state rather than one room a year. Next year alone needs
+    two classes, which means relocating two offices now in her classrooms; then one more room
+    each of the next two years, then three more.
+  - Vision: a "communication school" (TV, modeling, dance, drama, debate) built on partnerships,
+    e.g. NBC/Telemundo for a larger TV production program in the middle school.
+  - Promised electives to parents last year; hard to deliver in current space. Wants sports
+    (basketball, flag football for girls and boys on the soccer field) and arts strong enough
+    that families do not leave for other schools for band, orchestra or drama.
+  - Enrollment: three 5th grade sections (5A, 5B, 5C) feeding two 6th grade sections signals to
+    parents to re-register early. Needs space assurance before marketing growth.
+- **Court discussion (Alfie):** start with a regulation-quality multi-purpose court (basketball,
+    volleyball), later covered, in phases tied to fundraising. Alfie "cautiously excited" given
+    DERM and county process.
+- **Church and sewer:** Alfie said the church is not interested in partnering on the sewer
+    connection at this time, so it would be the school's cost alone.
+- Lisa finished ("I was actually done"). Doug: Lisa still talking at the cut, so chunk 4 may
+  continue her section or Q&A.
+
 ### Open items to watch
 - Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
