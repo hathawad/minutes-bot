@@ -52,8 +52,8 @@ Speaker 1 = Alfie throughout. Speaker 2 appears to be Doug calling motions and s
 - **Approval of agenda:** Diane moved, Jim seconded. No vote call heard; treat as carried.
 - **Previous minutes (10/15 and 11/12):** Alfie reviewed both, "they look great," no changes.
   Jerry (Speaker 3) asked whether they were condensed; Alfie: yes, a big difference, keep that
-  level of detail; the full versions stay as backup. **Motion to approve:** Speaker 2 ("I'll make
-  the motion"), Diane seconded. **Confirm with Doug who moved** (Doug himself?).
+  level of detail; the full versions stay as backup. **Motion to approve:** Doug moved (confirmed by
+  Doug), Diane seconded.
 - **Sewer project (Alfie):**
   - County-approved engineering plans let the project go out to bid. Preliminary estimates:
     $625K rear connection, $775K front; Alfie expects the rear to land near $700K with
@@ -94,4 +94,3 @@ Speaker 1 = Alfie throughout. Speaker 2 appears to be Doug calling motions and s
 ### Open items to watch
 - Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
-- Who moved approval of the prior minutes.
