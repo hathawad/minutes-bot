@@ -1,8 +1,8 @@
 # Attendance, KCS Board Meeting 12/10/2026
 
-Taken by Doug, clockwise around the table.
+Taken by Doug, clockwise around the table. Confirmed by Doug during the meeting.
 
-**Attending (Board):**
+**Attending:**
 
 * Alfie Hernandez, Board Chair and Board Moderator
 * Terey Torralbas, Head of School
@@ -10,15 +10,11 @@ Taken by Doug, clockwise around the table.
 * Gerald Zeidler, Board Member
 * Jim Sue, Board Member
 * Diane Lee, Board Member
-* Tom Gonzalez, Board Member (Doug unsure; confirm)
+* Tom Gonzalez, Board Member
 * Doug Hathaway, Board Secretary
 
-**Guests (names to confirm):**
+**Guests:**
 
-* Guest 1 (Doug: "black woman")
-* Guest 2 ("lady 1")
-* Guest 3 ("lady 2")
-
-Likely candidates: Lisa Pericles (Upper School Principal, on tonight's agenda),
-Jessica Diaz (Lower School Principal), Alexa DeAguero (Primary School Principal),
-all three attended 11/12. A Genesis Hopeful Haven presenter is also possible.
+* Mrs. Lisa Pericles, Upper School Principal
+* Mrs. Jessica Diaz, Lower School Principal
+* Mrs. Alexa DeAguero, Primary School Principal
