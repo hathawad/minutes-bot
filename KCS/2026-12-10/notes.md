@@ -43,7 +43,55 @@ Speaker IDs are guesses from context until the Plaud full transcript confirms th
   work group is updating the Board manual and aligning the Constitution, bylaws and manual.
 - **Order change:** Alfie goes next so Kris can finish eating; finance moves after Alfie's items.
 
+## Chunk 2 (Plaud 18:25:08, 23m 11s)
+
+`transcripts/incremental/02 - 2026-12-10 18_25_08-transcript.txt`
+
+Speaker 1 = Alfie throughout. Speaker 2 appears to be Doug calling motions and seconds.
+
+- **Approval of agenda:** Diane moved, Jim seconded. No vote call heard; treat as carried.
+- **Previous minutes (10/15 and 11/12):** Alfie reviewed both, "they look great," no changes.
+  Jerry (Speaker 3) asked whether they were condensed; Alfie: yes, a big difference, keep that
+  level of detail; the full versions stay as backup. **Motion to approve:** Speaker 2 ("I'll make
+  the motion"), Diane seconded. **Confirm with Doug who moved** (Doug himself?).
+- **Sewer project (Alfie):**
+  - County-approved engineering plans let the project go out to bid. Preliminary estimates:
+    $625K rear connection, $775K front; Alfie expects the rear to land near $700K with
+    contingency. Connection is all or nothing.
+  - Direction: confirm with DERM/the county whether adding two modular classrooms (no plumbing,
+    no increase to the approved 405-student enrollment) triggers a mandatory connection, and
+    whether the existing septic system can be upgraded instead. Alfie cites a clause that
+    applies only when added square footage is 25% or more of existing; plan is to stay under it.
+    The team is arguing this with the county now.
+  - Jerry asked why it was once expected to be much cheaper once neighbors connected in back.
+    Terey (Speaker 4): costs came down from five years ago but bids came in far higher than
+    expected.
+  - Alfie: the engineering spend is not wasted; approved plans can be resurrected later for a
+    future brick-and-mortar project. Found a 2021 application for four modulars that could also
+    have been resurrected (Terey notarized it, Jerry signed it, May 2021).
+- **Existing on-site modulars (5th grade):** out of service. Refurbish to studs (new cladding,
+  floors, foam, waterproofing, split A/C) about $80K, pending a structural check; replacing with
+  one two-classroom modular about $180K-$200K (sprinklers, state/county approval, hurricane
+  rated). Permit runners checking. Replacing both would be about $400K for four classrooms.
+  Alfie's preference is refurbishment.
+- **New modular:** one 50 x 24 ft unit, two classrooms, no restrooms (students use existing),
+  within the 405-student cap; about $200K; permitting depends on the sewer answer. Middle school
+  plan needs classrooms for 6th and 7th grade plus office space; Lisa and Terey to address.
+  Two-story modulars asked about; Alfie not sure. Units are fire-department grade.
+- **Process:** nothing happens until full information is in; Alfie brings recommendations to
+  the Board, then to the Session for approval. Goal: done by the start of next school year.
+- **Governance and Board Development work stream (Alfie):**
+  - Revised Constitution was presented to the Session and **adopted**.
+  - Corporate bylaws: the corporate board of trustees meets next week with attorneys on revising
+    Article 9 (dissolution clause), aiming to present at the January corporate meeting.
+  - School Board manual being updated; draft will go to the Board for review, then adoption.
+  - Of 9 deliverables for 2026-27, Governance is nearly done with 5, all mapped to FCIS
+    findings; Alfie expects about 80% complete by the March FCIS visit.
+- **Multi-purpose basketball court:** early planning phase only; design, location and cost to
+  come back to the Board, then the Session.
+- **Next:** Lisa Pericles (Upper School classrooms) is starting, then Kris (finance).
+
 ### Open items to watch
-- Treasurer appointment or motion.
-- Approval of agenda (not heard).
+- Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
+- Who moved approval of the prior minutes.
