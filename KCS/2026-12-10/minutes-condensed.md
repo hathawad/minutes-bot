@@ -65,7 +65,12 @@ Alfie shared a devotion from **1 Peter 4:10-11**: God gives each of us gifts to 
 **Head of School - Terey Torralbas**
 
 * **PTF Chase Bank account:** Alfie made a motion to **remove Cindy Leon as signer on the Parent-Teacher Fellowship's Chase account and add Terey Torralbas, Alexa DeAguero and Tom Gonzalez as signers**. Kris seconded. **M/S/P.**
-* **Advancement and Development work stream:** [PENDING: chunk 7 not yet transcribed.]
+* **Advancement and Development work stream:** Terey will introduce Mrs. Jacky Donate, Director of Development, to Tom so the committee can meet.
+* **Development Report:** Terey presented Jacky's progress report. The **1973 Society** has grown to 78 families, and its founding members will be honored with a plaque unveiling during the **UKnight Fund Giving Week in February**, which works toward the annual fund goal. Community partnerships (pop-up shops, a Thanksgiving sale, coffee carts) are under way, and the merchandise program has been a success and has lifted school spirit. Development now appears in the weekly newsletter. Priorities are Giving Week, leadership giving levels, more local business partnerships, and sponsorships and in-kind gifts. All Development funds go to the UKnight Fund.
+* **Sales tax on merchandise:** Tom confirmed the school pays sales tax when it purchases merchandise, so no further action is needed.
+* The school will better align the PTF and Development for next school year so the two do not compete.
+* Alfie noted that FCIS expects the Board to provide strategic oversight of fundraising. The report will be uploaded to the Board's shared folder, and the Board will continue to receive development updates.
+* **School credit card:** Terey has been approved for a new Kendall Christian School credit card. Once it arrives, the old card account will be closed.
 
 **Key Dates**
 

@@ -142,7 +142,23 @@ Alfie updated the Board on three facilities projects and the Governance and Boar
 
 *Advancement and Development work stream*
 
-* [PENDING: chunk 7 (7:20-7:35pm) not yet transcribed. Terey introduced Jacky Donate; Development Report.]
+* Terey has briefed Mrs. Jacky Donate, Director of Development, on the Advancement and Development work stream and will introduce her to Tom so the three committee members can meet.
+* **Development Report:** Terey presented Jacky's development progress report.
+  * Since April 2026, Development has grown the **1973 Society**, launched community partnerships and built a merchandise program, while remaining Christ-centered. The next priority is the **UKnight Fund Giving Week in February**, toward the annual goal of **$200,000** or more.
+  * **1973 Society:** 12 new families since April, for a total of 78. The September reception drew more than 100 guests, with the venue and beverages donated in kind. The founding members will be honored with a **plaque unveiling** during Giving Week, at the cafeteria entrance next to the mission wall (location previously approved). The plaque waits until all pledges are paid.
+  * **Community partnerships:** pop-up shops have raised over $400, with more planned at the Kendall campus on December 17 and February 20. A Boar's Head Thanksgiving sale raised $585, and an Easter sale is being explored. Parent-sponsored coffee carts will serve the primary campus holiday performances next week.
+  * **Merchandise:** started with $5,000 borrowed from the marketing budget (to be repaid within the year), the program has generated nearly **$40,000 in gross sales** across more than 15 KCS-branded items. The KCS sweat set is approved as a uniform alternative on announced days; Upper School students may wear it every Friday. School spirit among parents has grown noticeably.
+  * **Sales tax on merchandise:** Tom confirmed the school pays sales tax when it buys merchandise, so the school is covered. (Resolves the question open since November.)
+  * **Communications:** Development now appears in the weekly school newsletter, sharing funding priorities, campus improvements and ways to give.
+  * **Alignment with the PTF (confidential):** Because the PTF and Development operate separately, families get mixed messages about merchandise, sponsorships and involvement, and the PTF manages the school's social media, community chats and merchandise page. The report recommends shared access to those channels and one shared budget. Terey said the school is restructuring the PTF for next school year so that sales and fundraising sit with Development and the PTF focuses on supporting teachers and events. A Board member asked whether the PTF board has bought in; Terey said the PTF board rotates next year, which makes it a good time to change.
+  * **Priorities:** run Giving Week toward the $200,000 goal; add leadership giving levels to the 1973 Society; add local business partnerships; grow merchandise, sponsorships and in-kind donations, which are outside the budget.
+  * Terey praised Jacky's work in less than a year: she is personally invested as a parent, and families respond well to her. A development program was a long-standing FCIS recommendation.
+* Alfie thanked Terey, saying this is the report the Board needs. FCIS expects the Board to provide **strategic oversight of the school's fundraising** and recommended considering a development committee, so the Board should keep its finger on the pulse. The report will be uploaded to the Board's shared folder. Terey noted FCIS's main concern with the strategic plan was having goals without a way to achieve them; tying fundraising to specific goals, such as the multi-purpose court, addresses that.
+* Asked which budget line the funds fall under, Terey said all Development funds go to the **UKnight Fund**.
+
+*School credit card*
+
+* A Board member raised the school credit card. Terey reported that over Thanksgiving break she applied for and was approved for a **new Kendall Christian School credit card** with a $70,000 limit. Once it arrives, the school will move charges to it and **close the old card account**. Until now she had been covering some expenses personally.
 
 **Key Dates**
 
@@ -153,7 +169,7 @@ Alfie updated the Board on three facilities projects and the Governance and Boar
 
 **Open Floor**
 
-* No further questions or comments. [Confirm against chunk 7.]
+* Alfie asked for any comments or questions; there were none.
 
 **Closing Prayer & Adjournment**
 
@@ -175,10 +191,11 @@ KCS School Board Member Secretary
 
 **Drafting notes** (strip before circulating)
 
-1. **Chunk 7 (7:20-7:35pm) missing.** Terey's Advancement and Development report and anything else in that window still needs the transcript. Plaud transcription has not been started for it.
+1. **Confidential:** Terey said the PTF restructuring discussion is confidential. It is marked in the full draft and only summarized in the condensed version ("better align the PTF and Development"). Doug to decide whether even that line stays.
 2. **FCIS visit year.** Tonight's agenda says March 1, 2028; the October and November minutes say March 1, 2027, and Alfie spoke of "March" as the next visit. Used 2027. Confirm.
 3. **Order of business.** The agenda put agenda approval before FCIS 2.7 and the Constitution; at the meeting, approval came after them. The minutes follow the meeting's order. Genesis was discussed at the end of the meeting and is placed in Alfie's section, per Doug.
 4. **PTF motion wording.** The motion as spoken added signers; Terey's request was to remove Cindy, and Alfie asked to "clean that up to make it one clear motion." Written as one clean motion including the removal. Who seconded the amendment was not clear.
 5. **Adjournment.** No motion to adjourn was heard; time is approximate from the recording.
 6. **After the meeting** (not for the minutes): Terey shared that Mark Zanardi called; he received the Board's letter and is very grateful, and said the best help is for the school to keep growing.
-7. Speaker identification is from context; the full Plaud recording will confirm.
+7. **Sales tax:** the transcript says "did we ever get an answer from Ben on the tax?" The guide lists "Ben" as a mis-rendering of Tom. Terey answered that the school pays tax when it buys merchandise. Confirm it was Tom.
+8. Speaker identification is from context; the full Plaud recording will confirm.
