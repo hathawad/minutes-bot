@@ -201,6 +201,16 @@ Speaker 4 = Doug or another Board member calling the vote.
 - **Advancement and Development work stream (Terey):** starting; Jacky Donate to be introduced.
   Continues in the next chunk.
 
+## Placement note (Doug, during the meeting)
+
+- **Genesis Hopeful Haven:** Alfie raised it late in the meeting (chunk 7 or later). In the
+  minutes, put it in **Alfie's section**, not as a closing conversation. Background: on 3/19/2026
+  the Board voted unanimously (Jerry moved, Kris seconded) to strongly recommend against Genesis
+  using the campus for its summer 2026 program (safety with VBS children, cafeteria renovation,
+  wear and tear), and suggested Wayside, Miami Hope, and school-year engagement instead
+  (`KCS/2026-03-19/minutes.md`). Tonight's agenda listed a "Genesis Hopeful Haven Presentation -
+  2027 (Pending confirmation)."
+
 ### Open items to watch
 - Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
