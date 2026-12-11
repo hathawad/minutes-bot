@@ -172,12 +172,10 @@ Figures below are for reference only; condensed minutes carry no financial detai
   the 2027-28 budget; it was reworked to add a $50K reserve while keeping about a $33K surplus
   (prior version about $34K surplus). Kris: this phase should have been approved with tuition.
   - **Motion:** Jerry moved to approve the 2027-28 proposed budget; Diane seconded. No discussion.
-    **Vote: all in favor, unanimous.** Then a joke about Jim abstaining ("That's a joke").
-    **Confirm with Doug:** unanimous, or did Jim abstain?
+    **Vote: unanimous** (confirmed by Doug; the Jim-abstains remark was a joke).
 - **Strategic Planning and Financing work stream (Kris):** no update. Alfie: Governance is the
   priority work stream now; the Board will shift to the others once it is done.
 
 ### Open items to watch
 - Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
-- Budget vote: unanimous, or Jim abstained?
