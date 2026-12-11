@@ -118,6 +118,38 @@ Speaker 1 = Lisa, Speaker 3 = Alfie. Lisa's opening thanks are at the end of chu
 - Lisa finished ("I was actually done"). Doug: Lisa still talking at the cut, so chunk 4 may
   continue her section or Q&A.
 
+## Chunk 4 (Plaud 18:56:12, 11m 16s)
+
+`transcripts/incremental/04 - 2026-12-10 18_56_12-transcript.txt`
+
+Speaker guesses: 1 = Jerry (questions), 2 = Lisa, 3 = Terey, 4 = Alfie, 5 = a principal
+(Jessica or Alexa), 6 = a Board member (Terey later says "what John was saying," likely Jim).
+
+- **Q&A on Lisa's report: 5th to 6th grade retention.** Jerry asked what families are saying.
+  - Lisa: of about 35 fifth graders, at least 20 applied elsewhere; families are conditioned to
+    leave after 5th, and Westminster expanded capacity. KCS is much less expensive.
+  - 13 acceptance letters sent for 6th grade next year; responses pending. Some applied only to
+    KCS. Other schools' regular decisions come in January, so the picture is not final.
+  - Lisa now knows the 5th graders, so interviews may give way to automatic acceptance for
+    current KCS 5th graders. Moving 5th grade into the portables changed the mindset.
+- **Current 4th grade (Speaker 5):** about 59 students, boy-heavy, strong in basketball and
+  soccer, want to stay together.
+- **Why families leave (Terey):** parents call KCS "a gem" and "home," but children want sports
+  (basketball) or band; examples of families leaving for Westminster with regret.
+- **Realism (Speaker 6):** the middle school will not suit every 5th grader (no tackle football);
+  pick a few things and do them very well.
+- **Niche (Lisa, Terey):** shows and dance are strong; flag football, basketball and volleyball
+  (boys and girls) are the sports to add. Dance program is winning and has a buzz among dance
+  families but practices in the cafeteria or the tiled church lobby; Terey envisions an
+  auditioned dance and performing arts program (theater, TV production). On-campus athletics
+  build community.
+- **Space vision (Alfie):** the joint stewardship committee is working on space in the sanctuary
+  for pastoral and church staff. If that works, this whole wing could serve grades 5-8:
+  electives in modulars, arts room, Knights Academy, with the refurbished 5th grade trailers plus
+  two new modular rooms. That "would buy us a lot of time." A new building is for the next
+  generation.
+- **Next:** Kris (finance).
+
 ### Open items to watch
 - Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
