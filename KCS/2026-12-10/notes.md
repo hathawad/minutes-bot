@@ -150,6 +150,34 @@ Speaker guesses: 1 = Jerry (questions), 2 = Lisa, 3 = Terey, 4 = Alfie, 5 = a pr
   generation.
 - **Next:** Kris (finance).
 
+## Chunk 5 (Plaud 19:07:30, 7m 33s)
+
+`transcripts/incremental/05 - 2026-12-10 19_07_30-transcript.txt`
+
+Speaker 1 = Kris, Speaker 2 = Alfie, Speaker 4 = Doug (calling motions).
+Figures below are for reference only; condensed minutes carry no financial detail.
+
+- **Flourish investment update (Kris):** statement 10/8-11/7. About $3,701 interest for the
+  period, about $39.6K year to date, about 3.5%; daily balance roughly $1M-$1.5M. That interest
+  is now built into the budget rather than treated as surprise money.
+- **September and October financials (Kris):**
+  - September was ahead of budget by about $100K; October by about $30K.
+  - Difference is mostly health insurance: about $15K/month June-August, a $5K credit in
+    September, then $66K in October (maybe two months, still about double). Kris will check with
+    Georgina and Ana. Payroll-related costs also rose in Sept/Oct with full staff.
+  - Year to date through October: ahead of budget by about $7,600, including fundraising. Tight
+    year after removing about $300K revenue for missed enrollment (re-budget approved last month).
+- **2027-28 budget (phase two) approval:** (agenda listed "Revised Budget 2026-2027 Approval";
+  what was presented and voted on was the 2027-28 budget). Last month Jim noted no reserves in
+  the 2027-28 budget; it was reworked to add a $50K reserve while keeping about a $33K surplus
+  (prior version about $34K surplus). Kris: this phase should have been approved with tuition.
+  - **Motion:** Jerry moved to approve the 2027-28 proposed budget; Diane seconded. No discussion.
+    **Vote: all in favor, unanimous.** Then a joke about Jim abstaining ("That's a joke").
+    **Confirm with Doug:** unanimous, or did Jim abstain?
+- **Strategic Planning and Financing work stream (Kris):** no update. Alfie: Governance is the
+  priority work stream now; the Board will shift to the others once it is done.
+
 ### Open items to watch
 - Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
+- Budget vote: unanimous, or Jim abstained?
