@@ -176,6 +176,31 @@ Figures below are for reference only; condensed minutes carry no financial detai
 - **Strategic Planning and Financing work stream (Kris):** no update. Alfie: Governance is the
   priority work stream now; the Board will shift to the others once it is done.
 
+## Chunk 6 (Plaud 19:15:05, 5m 41s)
+
+`transcripts/incremental/06 - 2026-12-10 19_15_05-transcript.txt`
+
+Speaker 1 = Terey, Speaker 2 = Alfie (moves the motion), Speaker 3 = Jerry (governance question),
+Speaker 4 = Doug or another Board member calling the vote.
+
+- **PTF Chase Bank account (Terey):** the PTF has its own Chase checking account (still a school
+  account, since PTF falls under KCS). The only signer is Cindy Leon, who lives far away, which
+  has caused delays (she runs out of checks; the school pays and PTF reimburses). Terey asked to
+  remove Cindy and add herself and Alexa DeAguero (who works directly with PTF). Chase requires
+  the change in Board-approved minutes (per Georgina).
+  - Jerry asked whether delegating this is within current policy; consensus yes, and if not
+    clear, Governance will make it clear.
+  - Jim is a signer on the main school checking account; the Board added Tom as a backup Board
+    signer.
+  - **Motion (as amended):** Alfie moved to make Terey Torralbas, Tom Gonzalez and Alexa
+    DeAguero the signers on the PTF Chase account. Kris seconded the original motion; the
+    amendment adding Tom was seconded. **Passed.** Alfie: "we can clean that up to make it one
+    clear motion" in the minutes.
+  - **Confirm with Doug:** the motion should also state removing Cindy Leon as signer (Terey's
+    request; not said in the motion wording). Who seconded the amendment?
+- **Advancement and Development work stream (Terey):** starting; Jacky Donate to be introduced.
+  Continues in the next chunk.
+
 ### Open items to watch
 - Treasurer appointment or motion (not raised again in chunk 2).
 - Monthly Board visit to the school: who, and whether it gets assigned.
